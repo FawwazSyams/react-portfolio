@@ -188,6 +188,7 @@ import sertifikat4 from "/assets/sertifikat/sertifikat4.png";
 import sertifikat5 from "/assets/sertifikat/sertifikat5.png";
 import sertifikat6 from "/assets/sertifikat/sertifikat6.png";
 import sertifikat7 from "/assets/sertifikat/sertifikat7.png";
+import sertifikat8 from "/assets/sertifikat/sertifikat8.png";
 
 export const listSertifikat = [
   {
@@ -216,10 +217,10 @@ export const listSertifikat = [
   },
   {
     id: 4,
-    nama: "Data Science Introduction",
-    penerbit: "MySkill x IdScore",
-    gambar: sertifikat6,
-    link: "https://drive.google.com/file/d/19VnxGjDH6sT8rsBfx4hFZBeUm38i5L7C/view?usp=drive_link",
+    nama: "Ethical Hacker",
+    penerbit: "Cisco",
+    gambar: sertifikat8,
+    link: "https://drive.google.com/file/d/1YCw-yRjFiW0khayDPpkze-XHNC3mbPAU/view?usp=sharing",
     dad: "500",
   },
   {
