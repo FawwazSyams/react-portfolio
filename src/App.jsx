@@ -91,7 +91,7 @@ export default function App() {
             </h1>
 
             <p className="text-base sm:text-lg text-zinc-400 text-justify leading-relaxed max-w-2xl mb-8">
-              Saya <strong className="text-zinc-200 font-semibold">Fawwaz Muhammad Syams</strong>, mahasiswa Teknik Informatika di Politeknik TEDC Bandung. Berfokus pada pengembangan aplikasi modern serta eksplorasi desain grafis dan editorial brand identity.
+              Saya <strong className="text-zinc-200 font-semibold">Fawwaz Muhammad Syams</strong>, mahasiswa Teknik Informatika di Politeknik TEDC Bandung. Berfokus pada pengembangan aplikasi modern, pemahaman jaringan, serta eksplorasi desain grafis dan editorial brand identity.
             </p>
 
             {/* Deliberate Action Buttons */}
